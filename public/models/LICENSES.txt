@@ -1,0 +1,10 @@
+Product 3D model sources
+
+iphone-15.glb
+Source: grep-many/apple-iphone-15, https://github.com/grep-many/apple-iphone-15
+License: MIT. Copyright (c) 2025 grep-many.
+
+CC0 models:
+- smartphone.glb, laptop.glb, headphones.glb, earbuds.glb, camera.glb, tablet.glb, mouse.glb: tevy, https://tevy.dev/models
+- smartwatch.glb, power-bank.glb, mp3-player.glb: Mint, https://mint.gg/free-3d-models
+- ssd.glb: 3DAssets.dev, https://3dassets.dev/assets/computers-and-desk-gadgets-external-ssd-185da295
